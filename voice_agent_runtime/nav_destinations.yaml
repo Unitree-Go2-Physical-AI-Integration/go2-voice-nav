@@ -1,0 +1,33 @@
+map_id: floor10
+frame_id: map
+destinations:
+  - id: Sahas's Table
+    name: Sahas's Table
+    aliases:
+      - Table
+
+    pose:
+      x: 11.69
+      y: -0.80
+      yaw_deg: 90.0
+
+  - id: Gray Sofa
+    name: Gray Sofa
+    aliases:
+      - Sofa
+      
+    pose:
+      x: 7.51
+      y: 0.35
+      yaw_deg: 0.0
+
+  - id: Starting Position
+    name: Starting Position
+    aliases:
+      - my table
+      - charging position
+      - jeewantha's table
+    pose:
+      x: 0.42
+      y: -1.66
+      yaw_deg: 180.0

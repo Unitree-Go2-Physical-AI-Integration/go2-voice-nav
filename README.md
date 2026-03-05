@@ -2,6 +2,10 @@
 
 Python 3.11 runtime that connects OpenAI Realtime speech with ROS 2 navigation through rosbridge.
 
+## Demo Video
+
+- [Watch demo (1000393561.mp4)](1000393561.mp4)
+
 ## What It Runs
 
 - `voice_agent_runtime.realtime_voice_node`

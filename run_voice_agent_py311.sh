@@ -38,6 +38,8 @@ export NAV_RESULT_WAIT_S="${NAV_RESULT_WAIT_S:-0}"
 export NAV_USE_ROSOUT_SUCCESS="${NAV_USE_ROSOUT_SUCCESS:-1}"
 export NAV_ROSOUT_SUCCESS_WINDOW_S="${NAV_ROSOUT_SUCCESS_WINDOW_S:-8.0}"
 export NAV_ARRIVAL_RADIUS_M="${NAV_ARRIVAL_RADIUS_M:-2.5}"
+# Workspace that provides the go2_mapping package (goal_pose_relay).
+GO2_MAPPING_SETUP="${GO2_MAPPING_SETUP:-${HOME}/odom/install/setup.bash}"
 
 mkdir -p run
 
@@ -113,13 +115,13 @@ fi
 
 if [[ "${#GOAL_RELAY_PIDS[@]}" -gt 0 ]]; then
   echo "goal_pose_relay already running; skipping auto-start."
-elif [[ -f /opt/ros/foxy/setup.bash && -f /home/unitree/odom/install/setup.bash ]]; then
+elif [[ -f /opt/ros/foxy/setup.bash && -f "${GO2_MAPPING_SETUP}" ]]; then
   start_aux_cmd \
     "goal_pose_relay" \
-    "source /opt/ros/foxy/setup.bash >/dev/null 2>&1; source /home/unitree/odom/install/setup.bash >/dev/null 2>&1; exec ros2 run go2_mapping goal_pose_relay" \
+    "source /opt/ros/foxy/setup.bash >/dev/null 2>&1; source \"${GO2_MAPPING_SETUP}\" >/dev/null 2>&1; exec ros2 run go2_mapping goal_pose_relay" \
     "${GOAL_RELAY_LOG}"
 else
-  echo "Skipping goal_pose_relay auto-start (missing /opt/ros/foxy/setup.bash or /home/unitree/odom/install/setup.bash)." | tee -a "${GOAL_RELAY_LOG}"
+  echo "Skipping goal_pose_relay auto-start (missing /opt/ros/foxy/setup.bash or ${GO2_MAPPING_SETUP})." | tee -a "${GOAL_RELAY_LOG}"
 fi
 
 start_proc "voice_agent_runtime.realtime_voice_node" "${REALTIME_LOG}" "true"

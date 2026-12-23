@@ -62,7 +62,7 @@ flowchart LR
 Prerequisites: Nav2 is running on the Go2 with a saved map and the robot is localized. You also need an OpenAI API key.
 
 ```bash
-git clone https://github.com/Unitree-Go2-Physical-AI-Integration/Unitree_go2_Voice_2_nav.git go2-voice-nav
+git clone https://github.com/Unitree-Go2-Physical-AI-Integration/go2-voice-nav.git go2-voice-nav
 cd go2-voice-nav
 
 python3.11 -m venv .venv
@@ -141,11 +141,11 @@ run_voice_agent_py311.sh       # loads .env, starts the relay and the three node
 
 ## Related projects
 
-- `go2-slam-nav2`: real-robot SLAM Toolbox + AMCL + Nav2 with the Hesai XT-16 (provides `goal_pose_relay`)
-- [go2-react-controller](https://github.com/Unitree-Go2-Physical-AI-Integration/Go2-ReAct-Controller): ReAct agent with robot tools via the Unitree SDK
-- [go2-visitor-assistant](https://github.com/Unitree-Go2-Physical-AI-Integration/Go2-Visitor-Assistant): face-recognition reception agent with escort navigation
-- [go2-gazebo-slam](https://github.com/Unitree-Go2-Physical-AI-Integration/go2-slam-navigation): Gazebo simulation of Go2 SLAM
-- [go2-scratch-bridge](https://github.com/Unitree-Go2-Physical-AI-Integration/Unitree_Go2_scratch): Scratch blocks to ROS 2 `/cmd_vel`
+- [go2-slam-nav2](https://github.com/Unitree-Go2-Physical-AI-Integration/go2-slam-nav2): real-robot SLAM Toolbox + AMCL + Nav2 with the Hesai XT-16 (provides `goal_pose_relay`)
+- [go2-react-controller](https://github.com/Unitree-Go2-Physical-AI-Integration/go2-react-controller): ReAct agent with robot tools via the Unitree SDK
+- [go2-visitor-assistant](https://github.com/Unitree-Go2-Physical-AI-Integration/go2-visitor-assistant): face-recognition reception agent with escort navigation
+- [go2-gazebo-slam](https://github.com/Unitree-Go2-Physical-AI-Integration/go2-gazebo-slam): Gazebo simulation of Go2 SLAM
+- [go2-scratch-bridge](https://github.com/Unitree-Go2-Physical-AI-Integration/go2-scratch-bridge): Scratch blocks to ROS 2 `/cmd_vel`
 - Medium: [From Mapping to Movement: Nav2 Navigation and AI-Agent Control on the Unitree Go2 EDU](https://medium.com/@sahaseashangalle/from-mapping-to-movement-nav2-navigation-and-ai-agent-control-on-the-unitree-go2-edu-e37041259d08)
 - Medium: [From Simulation to Reality: SLAM-Based Mapping with the Unitree Go2 EDU](https://medium.com/@sahaseashangalle/from-simulation-to-reality-slam-based-mapping-with-the-unitree-go2-edu-3d77af8b30df)
 

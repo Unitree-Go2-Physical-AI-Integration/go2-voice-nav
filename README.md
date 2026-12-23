@@ -155,4 +155,4 @@ Built by Sahas Eashan during the Robotics Engineering internship at WSO2 (now Ch
 
 ## License
 
-`go2_webrtc_driver` is a separate third-party dependency under its own license.
+Apache-2.0, see [LICENSE](LICENSE). `go2_webrtc_driver` is a separate third-party dependency under its own license.

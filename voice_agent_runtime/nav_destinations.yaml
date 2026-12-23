@@ -1,8 +1,8 @@
 map_id: floor10
 frame_id: map
 destinations:
-  - id: Sahas's Table
-    name: Sahas's Table
+  - id: Desk
+    name: Desk
     aliases:
       - Table
 
@@ -26,7 +26,6 @@ destinations:
     aliases:
       - my table
       - charging position
-      - jeewantha's table
     pose:
       x: 0.42
       y: -1.66
